@@ -14,7 +14,7 @@ const projects = [
     description: "Movie recommendation app with a clean, modern interface.",
     techStack: ["React", "Node.js"],
     github: "https://github.com/Jandro-21/MovRecomendator",
-    demo: "https://movrecomendator.vercel.app",
+    demo: "https://movrecomendator.netlify.app/",
   },
 ];
 
