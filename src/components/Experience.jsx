@@ -68,10 +68,6 @@ export default function Skills() {
             );
           })}
         </div>
-
-        <p className="mt-8 text-center text-sm text-neutral-500">
-          {t('skills.experienceTodo')}
-        </p>
       </div>
     </section>
   );
