@@ -7,7 +7,7 @@
   "hero": {
     "role": "Full-Stack Developer",
     "name": "Alejandro Durillo Vargas",
-    "description": "Full-Stack Developer specialized in React, Node.js, and mobile apps with React Native. Passionate about writing clean, scalable code focused on user experience.",
+    "description": "Full-Stack Developer focused on product: design, architecture, and delivery of software that solves real problems. I care about clean engineering, good UX, and learning technologies that add value.",
     "ctaProjects": "View Projects",
     "ctaContact": "Contact",
     "location": "Málaga, Spain"
@@ -29,8 +29,7 @@
       "backend": "Backend",
       "mobile": "Mobile",
       "tools": "Tools"
-    },
-    "experienceTodo": "Looking for my work experience? The portfolio is my CV."
+    }
   },
   "contact": {
     "title": "Contact",
