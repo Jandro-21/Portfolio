@@ -1,55 +1,44 @@
-import GradientText from './GradientText'
-import BorderGlow from './BorderGlow'
-import skills from '../data/skills'
-import { SiHtml5, SiCss, SiJavascript, SiTypescript, SiReact, SiAngular, SiNodedotjs, SiOpenjdk, SiPython, SiPhp, SiMysql, SiLinux } from 'react-icons/si'
+import GradientText from './GradientText';
+import BorderGlow from './BorderGlow';
+import skills from '../data/skills';
+import { useLanguage } from '../i18n/LanguageContext';
 
 const CATEGORIES = [
-  { key: 'frontend', label: 'Frontend' },
-  { key: 'backend', label: 'Backend' },
-]
+  { key: 'frontend' },
+  { key: 'backend' },
+  { key: 'mobile' },
+  { key: 'tools' },
+];
 
-const SECTION_CLASSES = 'py-24 px-4 bg-neutral-800/30'
-const CONTAINER_CLASSES = 'max-w-6xl mx-auto'
-const SUBTITLE_CLASSES = 'text-neutral-400 mb-8 max-w-lg'
+const SECTION_CLASSES = 'py-24 px-4 bg-neutral-800/30';
+const CONTAINER_CLASSES = 'max-w-6xl mx-auto';
+const SUBTITLE_CLASSES = 'text-neutral-400 mb-8 max-w-lg';
 
-const techLogos = [
-  SiHtml5, SiCss, SiJavascript, SiTypescript, SiReact, SiAngular,
-  SiNodedotjs, SiOpenjdk, SiPython, SiPhp, SiMysql, SiLinux
-]
+export default function Skills() {
+  const { t } = useLanguage();
 
-export default function Experience() {
   return (
-    <section id="experience" className={SECTION_CLASSES}>
+    <section id="skills" className={SECTION_CLASSES} aria-labelledby="skills-title">
       <div className={CONTAINER_CLASSES}>
+        <h2 id="skills-title" className="sr-only">
+          {t('skills.title')}
+        </h2>
         <GradientText
-          colors={["#40ffaa", "#4079ff", "#40ffaa", "#4079ff", "#40ffaa"]}
+          colors={['#40ffaa', '#4079ff', '#40ffaa', '#4079ff', '#40ffaa']}
           animationSpeed={3}
           showBorder
           className="text-3xl font-bold mb-2"
+          pauseOnHover
         >
-          Skills & Experience
+          {t('skills.title')}
         </GradientText>
         <p className={SUBTITLE_CLASSES}>
-          Technologies and tools I work with on a daily basis to build production-ready applications.
+          {t('skills.subtitle')}
         </p>
 
-        <div className="mb-12 w-full overflow-hidden">
-          <div className="flex marquee">
-            {[...Array(3)].map((_, copyIdx) => (
-              <div key={copyIdx} className="flex items-center gap-12 mx-6">
-                {techLogos.map((Icon, i) => (
-                  <div key={`${copyIdx}-${i}`} className="flex items-center gap-12">
-                    <Icon className="text-4xl text-neutral-400 hover:text-indigo-400 transition-colors flex-shrink-0" />
-                  </div>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {CATEGORIES.map(({ key, label }) => {
-            const items = skills[key]
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {CATEGORIES.map(({ key }) => {
+            const items = skills[key];
             return (
               <BorderGlow
                 key={key}
@@ -64,23 +53,26 @@ export default function Experience() {
                 fillOpacity={0.0}
                 className="p-6 rounded-xl border border-neutral-800"
               >
-                <GradientText
-                  colors={["#40ffaa", "#4079ff", "#40ffaa", "#4079ff", "#40ffaa"]}
-                  animationSpeed={3}
-                  className="text-lg font-semibold mb-4"
-                >
-                  {label}
-                </GradientText>
+                <h3 className="text-lg font-semibold mb-4 text-neutral-100">{t(`skills.categories.${key}`)}</h3>
                 <div className="flex flex-wrap gap-2">
                   {items.map(skill => (
-                    <span key={skill} className="px-3 py-1.5 text-sm text-neutral-300 bg-neutral-700/50 rounded-lg transition-colors hover:bg-indigo-900/30 hover:text-indigo-400">{skill}</span>
+                    <span
+                      key={skill}
+                      className="px-3 py-1.5 text-sm text-neutral-300 bg-neutral-700/50 rounded-lg transition-colors hover:bg-indigo-900/30 hover:text-indigo-400"
+                    >
+                      {skill}
+                    </span>
                   ))}
                 </div>
               </BorderGlow>
-            )
+            );
           })}
         </div>
+
+        <p className="mt-8 text-center text-sm text-neutral-500">
+          {t('skills.experienceTodo')}
+        </p>
       </div>
     </section>
-  )
+  );
 }

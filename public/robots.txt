@@ -1,0 +1,11 @@
+# Robots.txt for Alejandro Durillo Vargas Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://jandro-portfolio.vercel.app/sitemap.xml
+
+# Disallow private/admin paths (none currently)
+# Disallow: /api/
+# Disallow: /_next/
+# Disallow: /static/

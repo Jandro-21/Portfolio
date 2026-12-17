@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "role": "Full-Stack Developer",
+    "name": "Alejandro Durillo Vargas",
+    "description": "Full-Stack Developer specialized in React, Node.js, and mobile apps with React Native. Passionate about writing clean, scalable code focused on user experience.",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Contact",
+    "location": "Málaga, Spain"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "A selection of projects I've built, each with its own technical challenge.",
+    "github": "GitHub of",
+    "demo": "Demo of",
+    "status": {
+      "inProgress": "Mobile App / In Progress"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies and tools I master to build complete applications.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "tools": "Tools"
+    },
+    "experienceTodo": "Looking for my work experience? The portfolio is my CV."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have a project in mind or just want to say hello? Feel free to reach out.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with React & Tailwind CSS"
+  },
+  "language": {
+    "es": "ES",
+    "en": "EN",
+    "label": "Language"
+  }
+}
